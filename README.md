@@ -42,7 +42,7 @@ Glossa è un'app nativa per macOS pensata per chi lavora sui documenti: leggi un
 - Esportazione in PDF e PDF/A.
 
 ### Anche su iPad
-Glossa ha anche una versione per iPad con Apple Pencil (lettore PDF e annotazioni a mano, quaderni, EPUB, Markdown e Typst). I PDF annotati su iPad si riaprono sul Mac con tutti i segni, e viceversa. La versione per iPad per ora non è distribuita.
+Glossa ha anche una versione per iPad con Apple Pencil: lettore PDF e annotazioni a mano, quaderni con livelli, penne salvate, lazo, righello, caselle di testo, note audio collegate al documento, EPUB, Markdown e Typst. I PDF annotati su iPad si riaprono sul Mac con tutti i segni, e viceversa; sul Mac si riascoltano anche le note audio. La versione per iPad per ora non è distribuita.
 
 ## Scarica e installa
 
