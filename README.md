@@ -6,13 +6,13 @@
 
 **Leggi PDF e libri, annotali, scrivi note in Markdown e documenti in Typst. Un'unica app nativa per Mac.**
 
-[**Sito di Glossa**](https://glossa-9ep.pages.dev) · [**Scarica l'ultima versione**](https://github.com/effe1209/Glossa-releases/releases/latest)
+[**Sito di Glossa**](https://prova-sito-nuovo.glossa-9ep.pages.dev) · [**Scarica l'ultima versione**](https://github.com/effe1209/Glossa-releases/releases/latest)
 
 </div>
 
 ---
 
-Questo repository contiene **solo i file da scaricare** di Glossa per Mac e le note di ogni versione. Guide, esempi e novità sono sul [sito](https://glossa-9ep.pages.dev).
+Questo repository contiene **solo i file da scaricare** di Glossa per Mac e le note di ogni versione. Guide, esempi e novità sono sul [sito](https://prova-sito-nuovo.glossa-9ep.pages.dev).
 
 ## Cos'è Glossa
 
